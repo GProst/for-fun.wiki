@@ -1,5 +1,3 @@
-# Breakpoints
-
 > **NOTE:**  we use these breakpoints in both `JS` and `CSS`
 
 | breakpoint | mediaQuery |
