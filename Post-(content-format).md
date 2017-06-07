@@ -4,7 +4,7 @@ Length of the title should be in the following range (symbols): *23 <= x <= 45*
 
 ## Front image
 
-Each image should have versions with the following resolutions (`px`):
+Each image should be **landscape** orientation and have versions with the following resolutions (`px`):
 
 ||||||||
 |---|---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Each image should have versions with the following resolutions (`px`):
 
 ## Single image in post
 
-Each image should have versions with the following resolutions (`px`):
+Each image should be **landscape** orientation and have versions with the following resolutions (`px`):
 
 |||||||
 |---|---|---|---|---|---|
