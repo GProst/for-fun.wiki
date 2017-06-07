@@ -1,6 +1,6 @@
 # Table of content:
 
-* [Breakpoints]()
+* [Breakpoints](https://github.com/GProst/for-fun/wiki/Breakpoints)
 * Content format:
     * [Post]()
     * [Post card]()
